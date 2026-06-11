@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# numba JIT cache
+*.nbi
+*.nbc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep final figures, ignore raw result dumps
+outputs/results/
